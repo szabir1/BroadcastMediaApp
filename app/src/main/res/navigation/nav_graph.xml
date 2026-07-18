@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/broadcastFragment">
+
+    <fragment
+        android:id="@+id/broadcastFragment"
+        android:name="com.example.broadcastmediaapp.ui.BroadcastFragment"
+        android:label="@string/broadcast_receiver" />
+
+    <fragment
+        android:id="@+id/imageScaleFragment"
+        android:name="com.example.broadcastmediaapp.ui.ImageScaleFragment"
+        android:label="@string/image_scale" />
+
+    <fragment
+        android:id="@+id/videoFragment"
+        android:name="com.example.broadcastmediaapp.ui.VideoFragment"
+        android:label="@string/video" />
+
+    <fragment
+        android:id="@+id/audioFragment"
+        android:name="com.example.broadcastmediaapp.ui.AudioFragment"
+        android:label="@string/audio" />
+
+</navigation>

@@ -1,0 +1,17 @@
+AI USAGE DECLARATION
+
+Project Title: BroadcastMediaApp
+Course Assignment: Android Fragments, Navigation Drawer, Broadcast Receiver, Image Scaling, Video and Audio
+
+I declare that I used AI-assisted learning and development tool while completing this assignment.
+
+AI assistance was used for:
+
+1. Understanding the assignment requirements.
+2. Planning the application structure and navigation flow.
+3. Creating and configuring fragments, activities and the navigation drawer.
+4. Understanding custom and system broadcast receivers.
+5. Debugging Gradle, dependency, XML, media playback and compatibility errors.
+6. Learning how to load an internet image and implement pinch-to-zoom.
+7. Learning how to play local video and audio files using Android media components.
+8. Reviewing code structure and suggesting corrections.

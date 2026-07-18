@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Broadcast Media App</string>
+
+
+    <string name="broadcast_receiver">Broadcast Receiver</string>
+    <string name="image_scale">Image Scale</string>
+    <string name="video">Video</string>
+    <string name="audio">Audio</string>
+
+
+    <string name="open_navigation_drawer">Open navigation drawer</string>
+    <string name="close_navigation_drawer">Close navigation drawer</string>
+
+
+    <string name="select_broadcast_type">Select a broadcast type</string>
+    <string name="proceed">Proceed</string>
+    <string name="selected_broadcast">Selected: %1$s</string>
+
+
+    <string-array name="broadcast_types">
+        <item>Custom broadcast receiver</item>
+        <item>System battery notification receiver</item>
+    </string-array>
+
+    <string name="enter_message_title">Enter Message</string>
+    <string name="message_prompt">Enter a message for the custom broadcast receiver</string>
+    <string name="message_hint">Type your message here</string>
+    <string name="next">Next</string>
+    <string name="message_required">Please enter a message</string>
+    <string name="message_saved">Entered message: %1$s</string>
+    <string name="battery_feature_next">Battery receiver will be implemented next</string>
+
+    <!-- Custom receiver-->
+    <string name="custom_receiver_title">Custom Broadcast Receiver</string>
+    <string name="message_sent_to_receiver">Message passed from the previous activity</string>
+    <string name="original_message_format">%1$s</string>
+    <string name="waiting_for_broadcast">Waiting for custom broadcast…</string>
+    <string name="broadcast_received_successfully">Custom broadcast received successfully</string>
+    <string name="received_message_format">Received message:\n%1$s</string>
+    <string name="no_message_received_yet">No message received yet</string>
+    <string name="send_broadcast_again">Send Broadcast Again</string>
+
+    <!-- Battery receive-->
+    <string name="battery_receiver_title">Battery Receiver</string>
+    <string name="current_battery_level">Current Battery Level</string>
+    <string name="battery_loading">--%</string>
+    <string name="waiting_for_battery_broadcast">Waiting for battery broadcast…</string>
+    <string name="battery_broadcast_received">Battery percentage broadcast received successfully</string>
+    <string name="battery_percentage_format">%1$d%%</string>
+    <string name="battery_unavailable">Unavailable</string>
+    <string name="battery_information_failed">Could not receive battery information</string>
+
+    <!-- Image Scale fragment -->
+    <string name="image_scale_instruction">Pinch with two fingers to zoom the internet image</string>
+    <string name="loading_image">Loading image from the internet…</string>
+    <string name="image_loaded_successfully">Image loaded. Use a pinch gesture to zoom.</string>
+    <string name="image_load_failed">Image could not be loaded. Check the internet connection and tap Reload.</string>
+    <string name="internet_image_description">Image loaded from the internet</string>
+    <string name="default_zoom_level">Zoom: 1.0x</string>
+    <string name="zoom_level_format">Zoom: %1$.1fx</string>
+    <string name="reset_zoom">Reset Zoom</string>
+    <string name="reload_image">Reload Image</string>
+
+    <!-- Video player fragment -->
+    <string name="video_player_heading">Video Player</string>
+    <string name="video_status_preparing">Preparing video…</string>
+    <string name="video_status_ready">Video is ready</string>
+    <string name="video_status_playing">Video is playing</string>
+    <string name="video_status_paused">Video is paused</string>
+    <string name="video_status_stopped">Video stopped</string>
+    <string name="video_status_completed">Video playback completed</string>
+    <string name="video_status_error">Unable to play the video</string>
+
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+
+    <!-- Audio player fragment -->
+    <string name="audio_player_heading">Audio Player</string>
+    <string name="audio_file_name">Sample Audio</string>
+    <string name="audio_status_ready">Audio is ready</string>
+    <string name="audio_status_playing">Audio is playing</string>
+    <string name="audio_status_paused">Audio is paused</string>
+    <string name="audio_status_stopped">Audio stopped</string>
+    <string name="audio_status_completed">Audio playback completed</string>
+    <string name="audio_status_error">Unable to play the audio</string>
+    <string name="default_audio_time">00:00</string>
+
+
+</resources>
